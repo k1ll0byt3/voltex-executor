@@ -8,7 +8,7 @@
 
 ## 📥 Installation
 
-1. Download the folder from the repository.
+1. Go to releases, then go to cloud and click download all
 2. Disable your antivirus (temporarily).
 3. Run **Voltex.exe**.
 4. Launch Roblox and join a game.
