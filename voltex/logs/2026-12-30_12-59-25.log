@@ -1,0 +1,142 @@
+[2026-12-30 12:59:25.348] [Xeno] [trace] Xeno is only maintained by Rizve. If you find any bugs, have any question, or just want to chat email me rizve@xeno.onl or DM me on Discord: .rizve
+[2026-12-30 12:59:25.349] [Xeno] [info] Version: Xeno - v1.4.0
+[2026-12-30 12:59:25.349] [Xeno] [info] Log file: C:\Users\User\Desktop\Xeno-v1.4.0\logs\2026-12-30_12-59-25.log
+[2026-12-30 12:59:25.351] [Xeno] [debug] Client Checker thread: 0x54cc8ff5b0
+[2026-12-30 12:59:25.351] [Xeno] [debug] Xeno Caching thread: 0x54cc8ff5a0
+[2026-12-30 12:59:25.351] [Xeno] [debug] WebSockets Cleaner thread: 0x54cc8ff590
+[2026-12-30 12:59:25.351] [Xeno] [debug] Xeno Server thread: 0x54cc8ff580
+[2026-12-30 12:59:25.351] [Xeno] [debug] Endpoint fetcher thread: 0x54cc8ff570
+[2026-12-30 12:59:25.351] [Cache] [info] Cache file: C:\Users\User\AppData\Local\Xeno\XENO_CACHE.bin
+[2026-12-30 12:59:25.351] [Xeno] [trace] Attempting to retrieve RBXClient data...
+[2026-12-30 12:59:25.353] [Server] [info] Xeno Server is Live on http://localhost:3110
+[2026-12-30 12:59:25.353] [Server] [info] Visit http://localhost:3110 to view any additional information
+[2026-12-30 12:59:25.735] [Xeno] [trace] Successfully retrieved Client data (Primary, attempt 1)
+[2026-12-30 12:59:52.086] [Xeno] [info] Creating new RBXClient: 22756
+[2026-12-30 12:59:52.087] [RBXClient] [info] [22756]: Initializing...
+[2026-12-30 12:59:52.087] [RBXClient] [info] [22756]: Version: Content
+[2026-12-30 12:59:52.087] [Xeno] [debug] Created RBXClient instance @0x19ca0ef15a0
+[2026-12-30 12:59:52.087] [Xeno] [info] Successfully created RBXClient: 22756
+[2026-12-30 12:59:52.089] [RBXClient] [error] [22756]: Offsets for version "Content" not found. Using offsets from default version: version-52ce6b53b208434f. If this Roblox version does not work, please report it to Rizve
+[2026-12-30 12:59:52.089] [RBXClient] [debug] [22756]: Fetching DataModel...
+[2026-12-30 12:59:54.457] [RBXClient] [debug] [22756]: 	String: 0x1da70a39810
+[2026-12-30 12:59:54.458] [RBXClient] [debug] [22756]: 	RenderView: 0x1cf90ea2ad0
+[2026-12-30 12:59:54.460] [RBXClient] [debug] [22756]: DataModel (Ugc): 0x1cf8daf3ec0
+[2026-12-30 12:59:54.461] [RBXClient] [debug] [22756]: LocalPlayer: 0x1da2b7f48d0
+[2026-12-30 12:59:54.461] [RBXClient] [debug] [Large_Lop (22756)]: LocalPlayer Name: 'Large_Lop'
+[2026-12-30 12:59:54.462] [RBXClient] [trace] [Large_Lop (22756)]: Attaching in-game using translation module.
+[2026-12-30 12:59:54.809] [RBXClient] [trace] [Large_Lop (22756)]: Intercepted translation module @0x1cfadefbe20
+[2026-12-30 12:59:54.854] [RBXClient] [trace] [Large_Lop (22756)][::CRefresh]: Client DataModel refreshed
+[2026-12-30 12:59:54.865] [RBXClient] [trace] [Large_Lop (22756)]: Attach ping received from client "Large_Lop", This indicates everything was successful.
+[2026-12-30 13:02:24.121] [RBXClient] [trace] [Large_Lop (22756)][::PlayerRemoving]: Player leaving ping recieved. We have to reattach.
+[2026-12-30 13:02:24.121] [RBXClient] [trace] [Large_Lop (22756)][::PlayerRemoving]: DataModel is being loaded...
+[2026-12-30 13:02:24.989] [RBXClient] [trace] 	[Large_Lop (22756)][::PlayerRemoving]: DataModel was loaded successfully
+[2026-12-30 13:02:24.990] [RBXClient] [trace] [Large_Lop (22756)][::PlayerRemoving]: DataModel (LuaApp): 0x1cfabcfaac0
+[2026-12-30 13:02:24.991] [RBXClient] [info] [Large_Lop (22756)]: Waiting for you to enter a game...
+[2026-12-30 13:03:03.606] [Execution] [error] [22756]: Could not find a CoreModule; You are not attached properly. There might be a error with the client init script or your Roblox window failed to refresh
+[2026-12-30 13:03:23.458] [RBXClient] [info] [Large_Lop (22756)]:  Game has loaded (yielding)
+[2026-12-30 13:03:23.458] [RBXClient] [trace] [Large_Lop (22756)]: Attaching in-game using translation module.
+[2026-12-30 13:03:24.050] [RBXClient] [trace] [Large_Lop (22756)]: Intercepted translation module @0x1cf932e29a0
+[2026-12-30 13:03:24.584] [RBXClient] [warning] [Large_Lop (22756)]: Attach is taking longer than expected... (I hate you Large_Lop)
+[2026-12-30 13:03:26.727] [RBXClient] [warning] [Large_Lop (22756)]: Client is attached but failed to ping the server due to unstable network -- Xeno may not work properly on a slow or unstable network!
+[2026-12-30 13:03:51.692] [RBXClient] [trace] [Large_Lop (22756)][::CRefresh]: Client DataModel refreshed
+[2026-12-30 13:03:51.717] [RBXClient] [trace] [Large_Lop (22756)]: Attach ping received from client "Large_Lop", This indicates everything was successful.
+[2026-12-30 13:04:20.941] [RBXClient] [trace] [Large_Lop (22756)][::PlayerRemoving]: Player leaving ping recieved. We have to reattach.
+[2026-12-30 13:04:20.941] [RBXClient] [trace] [Large_Lop (22756)][::PlayerRemoving]: DataModel is being loaded...
+[2026-12-30 13:04:21.014] [RBXClient] [trace] 	[Large_Lop (22756)][::PlayerRemoving]: DataModel was loaded successfully
+[2026-12-30 13:04:21.015] [RBXClient] [trace] [Large_Lop (22756)][::PlayerRemoving]: DataModel (LuaApp): 0x1cfabcfaac0
+[2026-12-30 13:04:21.016] [RBXClient] [info] [Large_Lop (22756)]: Waiting for you to enter a game...
+[2026-12-30 13:04:39.322] [RBXClient] [info] [Large_Lop (22756)]:  Game has loaded (yielding)
+[2026-12-30 13:04:39.322] [RBXClient] [trace] [Large_Lop (22756)]: Attaching in-game using translation module.
+[2026-12-30 13:04:39.680] [RBXClient] [trace] [Large_Lop (22756)]: Intercepted translation module @0x1cfb743e820
+[2026-12-30 13:04:39.735] [RBXClient] [trace] [Large_Lop (22756)][::CRefresh]: Client DataModel refreshed
+[2026-12-30 13:04:39.742] [RBXClient] [trace] [Large_Lop (22756)]: Attach ping received from client "Large_Lop", This indicates everything was successful.
+[2026-12-30 13:07:10.469] [RBXClient] [trace] [Large_Lop (22756)][::PlayerRemoving]: Player leaving ping recieved. We have to reattach.
+[2026-12-30 13:07:10.469] [RBXClient] [trace] [Large_Lop (22756)][::PlayerRemoving]: DataModel is being loaded...
+[2026-12-30 13:07:10.529] [RBXClient] [trace] 	[Large_Lop (22756)][::PlayerRemoving]: DataModel was loaded successfully
+[2026-12-30 13:07:10.552] [RBXClient] [trace] [Large_Lop (22756)][::PlayerRemoving]: DataModel (LuaApp): 0x1cfabcfaac0
+[2026-12-30 13:07:10.553] [RBXClient] [info] [Large_Lop (22756)]: Waiting for you to enter a game...
+[2026-12-30 13:07:21.520] [RBXClient] [info] [Large_Lop (22756)]:  Game has loaded (yielding)
+[2026-12-30 13:07:21.520] [RBXClient] [trace] [Large_Lop (22756)]: Attaching in-game using translation module.
+[2026-12-30 13:07:21.911] [RBXClient] [trace] [Large_Lop (22756)]: Intercepted translation module @0x1cf9ebf50a0
+[2026-12-30 13:07:22.055] [RBXClient] [trace] [Large_Lop (22756)][::CRefresh]: Client DataModel refreshed
+[2026-12-30 13:07:22.063] [RBXClient] [trace] [Large_Lop (22756)]: Attach ping received from client "Large_Lop", This indicates everything was successful.
+[2026-12-30 13:10:17.228] [RBXClient] [trace] [Large_Lop (22756)][::PlayerRemoving]: Player leaving ping recieved. We have to reattach.
+[2026-12-30 13:10:17.228] [RBXClient] [trace] [Large_Lop (22756)][::PlayerRemoving]: DataModel is being loaded...
+[2026-12-30 13:10:17.290] [RBXClient] [trace] 	[Large_Lop (22756)][::PlayerRemoving]: DataModel was loaded successfully
+[2026-12-30 13:10:17.291] [RBXClient] [trace] [Large_Lop (22756)][::PlayerRemoving]: DataModel (LuaApp): 0x1cfabcfaac0
+[2026-12-30 13:10:17.292] [RBXClient] [info] [Large_Lop (22756)]: Waiting for you to enter a game...
+[2026-12-30 13:10:36.410] [RBXClient] [info] [Large_Lop (22756)]:  Game has loaded (yielding)
+[2026-12-30 13:10:36.410] [RBXClient] [trace] [Large_Lop (22756)]: Attaching in-game using translation module.
+[2026-12-30 13:10:36.811] [RBXClient] [trace] [Large_Lop (22756)]: Intercepted translation module @0x1cfa3a247a0
+[2026-12-30 13:10:37.345] [RBXClient] [warning] [Large_Lop (22756)]: Attach is taking longer than expected... (I hate you Large_Lop)
+[2026-12-30 13:10:37.398] [RBXClient] [trace] [Large_Lop (22756)][::CRefresh]: Client DataModel refreshed
+[2026-12-30 13:10:37.409] [RBXClient] [trace] [Large_Lop (22756)]: Attach ping received from client "Large_Lop", This indicates everything was successful.
+[2026-12-30 13:13:35.599] [Execution] [warning] [22756]: Could not verify that the execution module has changed. Script may not be executed! (Your Roblox client cannot keep up and may be overloaded)
+[2026-12-30 13:13:54.026] [Execution] [warning] [22756]: Could not verify that the execution module has changed. Script may not be executed! (Your Roblox client cannot keep up and may be overloaded)
+[2026-12-30 13:14:36.797] [RBXClient] [trace] [Large_Lop (22756)][::PlayerRemoving]: Player leaving ping recieved. We have to reattach.
+[2026-12-30 13:14:36.797] [RBXClient] [trace] [Large_Lop (22756)][::PlayerRemoving]: DataModel is being loaded...
+[2026-12-30 13:14:36.888] [RBXClient] [trace] 	[Large_Lop (22756)][::PlayerRemoving]: DataModel was loaded successfully
+[2026-12-30 13:14:36.891] [RBXClient] [trace] [Large_Lop (22756)][::PlayerRemoving]: DataModel (LuaApp): 0x1cfabcfaac0
+[2026-12-30 13:14:36.891] [RBXClient] [info] [Large_Lop (22756)]: Waiting for you to enter a game...
+[2026-12-30 13:15:29.281] [RBXClient] [info] [Large_Lop (22756)]:  Game has loaded (yielding)
+[2026-12-30 13:15:29.281] [RBXClient] [trace] [Large_Lop (22756)]: Attaching in-game using translation module.
+[2026-12-30 13:15:29.598] [RBXClient] [trace] [Large_Lop (22756)]: Intercepted translation module @0x1cfa58e05a0
+[2026-12-30 13:15:30.154] [RBXClient] [warning] [Large_Lop (22756)]: Attach is taking longer than expected... (I hate you Large_Lop)
+[2026-12-30 13:15:32.212] [RBXClient] [warning] [Large_Lop (22756)]: Client is attached but failed to ping the server due to unstable network -- Xeno may not work properly on a slow or unstable network!
+[2026-12-30 13:15:35.242] [RBXClient] [trace] [Large_Lop (22756)][::CRefresh]: Client DataModel refreshed
+[2026-12-30 13:15:35.250] [RBXClient] [trace] [Large_Lop (22756)]: Attach ping received from client "Large_Lop", This indicates everything was successful.
+[2026-12-30 13:20:24.167] [RBXClient] [trace] [Large_Lop (22756)][::PlayerRemoving]: Player leaving ping recieved. We have to reattach.
+[2026-12-30 13:20:24.170] [RBXClient] [trace] [Large_Lop (22756)][::PlayerRemoving]: DataModel (LuaApp): 0x1cfabcfaac0
+[2026-12-30 13:20:24.171] [RBXClient] [info] [Large_Lop (22756)]: Waiting for you to enter a game...
+[2026-12-30 13:20:41.763] [RBXClient] [info] [Large_Lop (22756)]:  Game has loaded (yielding)
+[2026-12-30 13:20:41.763] [RBXClient] [trace] [Large_Lop (22756)]: Attaching in-game using translation module.
+[2026-12-30 13:20:42.102] [RBXClient] [trace] [Large_Lop (22756)]: Intercepted translation module @0x1cfc4d5f120
+[2026-12-30 13:20:42.647] [RBXClient] [warning] [Large_Lop (22756)]: Attach is taking longer than expected... (I hate you Large_Lop)
+[2026-12-30 13:20:44.676] [RBXClient] [warning] [Large_Lop (22756)]: Client is attached but failed to ping the server due to unstable network -- Xeno may not work properly on a slow or unstable network!
+[2026-12-30 13:20:47.411] [RBXClient] [trace] [Large_Lop (22756)][::CRefresh]: Client DataModel refreshed
+[2026-12-30 13:20:47.419] [RBXClient] [trace] [Large_Lop (22756)]: Attach ping received from client "Large_Lop", This indicates everything was successful.
+[2026-12-30 13:21:02.698] [WebSocket] [debug] [22756]: Connection established for url 'wss://eu2-roblox-auth.luarmor.net:443/wshttpemu'
+[2026-12-30 13:21:13.170] [WebSocket] [debug] [22756]: WebSocket Closed for url 'wss://eu2-roblox-auth.luarmor.net:443/wshttpemu'
+[2026-12-30 13:23:26.806] [RBXClient] [trace] [Large_Lop (22756)][::PlayerRemoving]: Player leaving ping recieved. We have to reattach.
+[2026-12-30 13:23:26.806] [RBXClient] [trace] [Large_Lop (22756)][::PlayerRemoving]: DataModel is being loaded...
+[2026-12-30 13:23:26.871] [RBXClient] [trace] 	[Large_Lop (22756)][::PlayerRemoving]: DataModel was loaded successfully
+[2026-12-30 13:23:26.880] [RBXClient] [trace] [Large_Lop (22756)][::PlayerRemoving]: DataModel (LuaApp): 0x1cfabcfaac0
+[2026-12-30 13:23:26.881] [RBXClient] [info] [Large_Lop (22756)]: Waiting for you to enter a game...
+[2026-12-30 13:25:39.144] [RBXClient] [info] [Large_Lop (22756)]:  Game has loaded (yielding)
+[2026-12-30 13:25:39.144] [RBXClient] [trace] [Large_Lop (22756)]: Attaching in-game using translation module.
+[2026-12-30 13:25:39.638] [RBXClient] [trace] [Large_Lop (22756)]: Intercepted translation module @0x1da2a3f1aa0
+[2026-12-30 13:25:40.211] [RBXClient] [warning] [Large_Lop (22756)]: Attach is taking longer than expected... (I hate you Large_Lop)
+[2026-12-30 13:25:42.307] [RBXClient] [warning] [Large_Lop (22756)]: Client is attached but failed to ping the server due to unstable network -- Xeno may not work properly on a slow or unstable network!
+[2026-12-30 13:25:43.487] [RBXClient] [trace] [Large_Lop (22756)][::CRefresh]: Client DataModel refreshed
+[2026-12-30 13:25:43.504] [RBXClient] [trace] [Large_Lop (22756)]: Attach ping received from client "Large_Lop", This indicates everything was successful.
+[2026-12-30 13:31:46.416] [RBXClient] [trace] [Large_Lop (22756)][::PlayerRemoving]: Player leaving ping recieved. We have to reattach.
+[2026-12-30 13:31:46.416] [RBXClient] [trace] [Large_Lop (22756)][::PlayerRemoving]: DataModel is being loaded...
+[2026-12-30 13:31:46.860] [RBXClient] [trace] 	[Large_Lop (22756)][::PlayerRemoving]: DataModel was loaded successfully
+[2026-12-30 13:31:46.860] [RBXClient] [trace] [Large_Lop (22756)][::PlayerRemoving]: DataModel (Ugc): 0x1cf916f56c0
+[2026-12-30 13:31:46.861] [RBXClient] [info] [Large_Lop (22756)]: Waiting for you to enter a game...
+[2026-12-30 13:31:50.926] [RBXClient] [info] [Large_Lop (22756)]:  Game has loaded (yielding)
+[2026-12-30 13:31:50.926] [RBXClient] [trace] [Large_Lop (22756)]: Attaching in-game using translation module.
+[2026-12-30 13:31:51.247] [RBXClient] [trace] [Large_Lop (22756)]: Intercepted translation module @0x1cfc7d353a0
+[2026-12-30 13:31:51.269] [RBXClient] [trace] [Large_Lop (22756)][::CRefresh]: Client DataModel refreshed
+[2026-12-30 13:31:51.276] [RBXClient] [trace] [Large_Lop (22756)]: Attach ping received from client "Large_Lop", This indicates everything was successful.
+[2026-12-30 13:36:06.539] [RBXClient] [trace] [Large_Lop (22756)][::PlayerRemoving]: Player leaving ping recieved. We have to reattach.
+[2026-12-30 13:36:06.539] [RBXClient] [trace] [Large_Lop (22756)][::PlayerRemoving]: DataModel is being loaded...
+[2026-12-30 13:36:06.606] [RBXClient] [trace] 	[Large_Lop (22756)][::PlayerRemoving]: DataModel was loaded successfully
+[2026-12-30 13:36:06.607] [RBXClient] [trace] [Large_Lop (22756)][::PlayerRemoving]: DataModel (LuaApp): 0x1cfabcfaac0
+[2026-12-30 13:36:06.608] [RBXClient] [info] [Large_Lop (22756)]: Waiting for you to enter a game...
+[2026-12-30 13:36:52.040] [RBXClient] [info] [Large_Lop (22756)]:  Game has loaded (yielding)
+[2026-12-30 13:36:52.040] [RBXClient] [trace] [Large_Lop (22756)]: Attaching in-game using translation module.
+[2026-12-30 13:36:52.430] [RBXClient] [trace] [Large_Lop (22756)]: Intercepted translation module @0x1cfc633dc20
+[2026-12-30 13:36:52.995] [RBXClient] [warning] [Large_Lop (22756)]: Attach is taking longer than expected... (I hate you Large_Lop)
+[2026-12-30 13:36:55.046] [RBXClient] [warning] [Large_Lop (22756)]: Client is attached but failed to ping the server due to unstable network -- Xeno may not work properly on a slow or unstable network!
+[2026-12-30 13:37:15.552] [RBXClient] [trace] [Large_Lop (22756)][::CRefresh]: Client DataModel refreshed
+[2026-12-30 13:37:15.561] [RBXClient] [trace] [Large_Lop (22756)]: Attach ping received from client "Large_Lop", This indicates everything was successful.
+[2026-12-30 13:37:41.710] [RBXClient] [trace] [Large_Lop (22756)][::PlayerRemoving]: Player leaving ping recieved. We have to reattach.
+[2026-12-30 13:37:41.710] [RBXClient] [trace] [Large_Lop (22756)][::PlayerRemoving]: DataModel is being loaded...
+[2026-12-30 13:37:41.769] [RBXClient] [trace] 	[Large_Lop (22756)][::PlayerRemoving]: DataModel was loaded successfully
+[2026-12-30 13:37:41.770] [RBXClient] [trace] [Large_Lop (22756)][::PlayerRemoving]: DataModel (LuaApp): 0x1cfabcfaac0
+[2026-12-30 13:37:41.771] [RBXClient] [info] [Large_Lop (22756)]: Waiting for you to enter a game...
+[2026-12-30 13:38:42.397] [Xeno] [info] Removed RBXClient: 22756
+[2026-12-30 13:38:43.631] [RBXClient] [critical] [Large_Lop (22756)]: Client was closed while waiting to enter a game
+[2026-12-30 13:38:43.631] [RBXClient] [trace] [Large_Lop (22756)][::~RBXClient]: Client was closed and cleaned up successfully
+[2026-12-30 13:38:47.412] [Xeno] [info] Cleaned up '22756' from InitializedClients
