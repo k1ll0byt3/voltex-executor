@@ -1,50 +1,52 @@
-# Voltex https://volt3x.netlify.app/
+# Voltex
 
-**Voltex** — a premium cheat suite for Roblox. Fast loading, silent operation, full control. Runs through the **Xeno** loader.
+Сайт: https://volt3x.netlify.app/
 
-![Version](https://img.shields.io/badge/version-2.4.1-white) ![Status](https://img.shields.io/badge/status-undetected-white) ![Platform](https://img.shields.io/badge/platform-Windows-white) ![Game](https://img.shields.io/badge/game-Roblox-white)
+**Voltex** — премиальный набор читов для Roblox. Быстрая загрузка, тихая работа, полный контроль. Работает через загрузчик **Xeno**.
 
----
-
-## 📥 Installation
-
-1. Go to releases, then go to cloud and click download all
-2. Disable your antivirus (temporarily).
-3. Run **Voltex.exe**.
-4. Launch Roblox and join a game.
-5. Done. The Voltex panel appears automatically.
-
-> Antivirus must be disabled during installation — false positives are expected. You can re-enable it after the setup completes.
+![Версия](https://img.shields.io/badge/version-2.4.1-white) ![Статус](https://img.shields.io/badge/status-undetected-white) ![Платформа](https://img.shields.io/badge/platform-Windows-white) ![Игра](https://img.shields.io/badge/game-Roblox-white)
 
 ---
 
-## ⚡ Features
+## 📥 Установка
+
+1. Перейдите в **Releases**, затем в **Cloud** и нажмите **Download all**.
+2. Временно отключите антивирус.
+3. Запустите **Voltex.exe**.
+4. Запустите Roblox и присоединитесь к игре.
+5. Готово. Панель Voltex появится автоматически.
+
+> Антивирус нужно отключить на время установки — ложные срабатывания ожидаемы. После завершения установки его можно включить обратно.
+
+---
+
+## ⚡ Возможности
 
 ### Speed
-Instant cheat loading. Minimal delay at every stage — from connection to injection.
+Мгновенная загрузка читов. Минимальная задержка на каждом этапе — от подключения до инъекции.
 
 ### Stealth
-Bypasses heuristics and signatures. Silent operation with no traces in memory. Detection — **0%** in our tests.
+Обход эвристик и сигнатур. Тихая работа без следов в памяти. Обнаружение — **0%** по нашим тестам.
 
 ### Control
-Full access to all functions. Manage the game and environment from a single panel. Everything in one place, no extra windows.
+Полный доступ ко всем функциям. Управление игрой и окружением из единой панели. Всё в одном месте, без лишних окон.
 
 ### Updates
-Regular updates for current game versions. Within 24 hours after major Roblox patches. Minor fixes several times a week. Updates apply automatically on next launch.
+Регулярные обновления под актуальные версии игры. В течение 24 часов после крупных патчей Roblox. Мелкие правки — несколько раз в неделю. Обновления применяются автоматически при следующем запуске.
 
 ---
 
-## 📊 Metrics
+## 📊 Метрики
 
-| Metric | Value |
-|--------|-------|
+| Метрика | Значение |
+|---------|----------|
 | **Uptime** | 99.9% |
 | **Load time** | < 5 ms |
 | **Detection** | 0 |
 
 ---
 
-## 🎮 Quick Start
+## 🎮 Быстрый старт
 
 ```lua
 -- Voltex · entry point
